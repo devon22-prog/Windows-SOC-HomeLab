@@ -1,5 +1,5 @@
 Using event viewer to see the logons recorded on a host. I found interactive logons and service logons by looking through the information provided by event properties
-![Event ID Unit 01 investigation evidence](Unit 01 investigation evidence.png)
+![Event ID Unit 01 investigation evidence](Unit%2001%20investigation%20evidence.png)
 
 
 This picture was found in the event viewer and it shows after searching for event ID 4624 because that shows a successful login
