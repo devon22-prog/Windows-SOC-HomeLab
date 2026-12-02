@@ -11,7 +11,7 @@ A successful service logon( Event ID 4624, Logon Type 5) occurred on SOC-WIN11. 
 
 ## Investigation 2 - Interactive Logon
 
-![Interactive Logon - Desktop Window Manager](Unit-01-Windows-Authentication/screenshots/4624-interactive-logon-dwm.png)
+![Interactive Logon - Desktop Window Manager]([Unit-01-Windows-Authentication/screenshots/4624-interactive-logon-dwm.png](https://github.com/devon22-prog/Windows-SOC-HomeLab/blob/main/Unit-01-Windows-Authentication%20/%20%20screenshots/4624-interactive-logon-dwm.png))
 
 In this image I used the XML code on the left to do a specified search for logon type 2 which is an interactive logon meaning someone logged on locally. A report of this logon would look like
 A successful logon (EVENT ID 4624 Logon Type 2) occurred on SOC WIN11. The new logon was associated with the user DWM-1 in the Windows Manager domain and originated from C:\Windows\System32\winlogon.exe. The account and process are associated with windows desktop/session management. Based on the available evidence, the activity appears consistent with normal Windows operation system activity and does not appear suspicious
