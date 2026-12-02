@@ -20,7 +20,7 @@ A successful logon (EVENT ID 4624 Logon Type 2) occurred on SOC WIN11. The new l
 
 ## Investigation 3 - Microsoft Account Logon
 
-![Microsoft Account Logon](screenshots/4624-microsoft-account-logon.png)
+![Unit-01-Windows-Authentication /  screenshots/4624-microsoft-account-logon.png](screenshots/4624-microsoft-account-logon.png)
 
 This image is the same idea but this time It is of an actual user logon
 A saucerful logon(Event ID 4624, Logon Type 2) occurred on 8/19/2026 4:56:15 PM The authentication was associated with with my Microsoft account in the Microsoft Account domain. The authenitcation pacakge was CloudAP, and the associated process was C:\Windows\System32\oobe\UserOOBEBroker.exe. The event occurred during the initial windows 11 setup process. Based on the account, auth method, process, timestamp, and known activity this logon appears legitamate and does not indicate suspicious activity
