@@ -16,13 +16,13 @@ The objective is to develop practical Security Operations Center (SOC) analyst s
 
 ## Investigations
 
-### Lab 1: Windows Authentication Analysis
+###  [Unit 01 - Windows Authentication Analysis](./Unit-01-Windows-Authentication%20/)
 Investigated Windows Security Event ID 4624 and compared interactive and service logons using account identities, logon types, and process information.
 
-### Lab 2: Account Activity and Failed Logons
+### [Unit 02 - Account Activity and Failed Logon Analysis](./Unit-02-Account-Activity/)
 Created a local test account and investigated Event IDs 4720, 4625, and 4624. Correlated multiple failed authentication attempts followed by a successful logon and assessed the activity using available evidence.
 
-### Lab 3: Sysmon Process Creation Analysis
+### [Unit 03 - Sysmon and Process Telemetry](./Unit-03-Sysmon-Process-Telemetry/)
 Installed Microsoft Sysmon and investigated Event ID 1. Examined process execution details, command lines, executable paths, hashes, and parent-child process relationships involving PowerShell and Notepad.
 
 ## Skills Practiced
