@@ -2,7 +2,7 @@
 
 ## Investigation 1 - Service Logon
 
-![Service Logon](./screenshots/Unit%2001%20investigation%20evidence.png)
+![Service Logon](screenshots/Unit%2001%20investigation%20evidence.png)
 
 This picture was found in the event viewer and it shows after searching for event ID 4624 because that shows a successful login
 A successful service logon( Event ID 4624, Logon Type 5) occurred on SOC-WIN11. The authentication was associated with the computer identity SOC-WIN11$ in the WORKGROUP environment and originated from C:\Windows\System32\services.exe. The activity is consistent with normal windows service activity and, based on the available evidence does not appear suspicious
