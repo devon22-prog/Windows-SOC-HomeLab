@@ -1,5 +1,4 @@
 # Windows-SOC-HomeLab
-# Windows SOC Home Lab
 
 ## Project Overview
 
