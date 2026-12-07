@@ -41,9 +41,13 @@ The use of the -EncodedCommand argument represents potentially suspicious behavi
 However, encoded PowerShell commands are not inherently malicious and may be used for legitimate administrative purposes.
 The recorded SHA-256 hash matches the hash identified during the previous PowerShell investigation. This demonstrates that the same executable can be associated with different behaviors depending on its command-line arguments.
 Based on the known activity performed during this controlled lab, the process creation is consistent with an intentional, benign simulation.<br>
+
 Controlled Powershell Command 
 
-![PowerShell Encoded Command Execution](screenshots/powershell-encoded-command-execution.png)
+![PowerShell Encoded Command Execution](screenshots/powershell-encoded-command-execution.png) <br>
+
+Safely Decoding Powershell Command 
+![Decoded PowerShell Command](screenshots/powershell-decoded-command.png)
 ---
 
 ## Skills Developed
