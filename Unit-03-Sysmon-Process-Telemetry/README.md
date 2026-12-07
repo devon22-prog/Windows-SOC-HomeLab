@@ -24,7 +24,8 @@ This screenshot was taken on 9/3/26 and shows the creation of a Notepad process.
 ---
 
 ## Investigation 2 – Encoded PowerShell Execution
-Investigation Findings
+![Sysmon Encoded PowerShell Event](screenshots/event1-encoded-powershell.png)
+
 On October 3, 2026, at 10:37:25 AM, Sysmon recorded an Event ID 1 (Process Creation) on the endpoint SOC-WIN11.
 The process was executed under the user account SOC-WIN11\adpte and assigned Process ID 8136. The Image field identified the executable as:
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
@@ -39,8 +40,10 @@ Security Analysis
 The use of the -EncodedCommand argument represents potentially suspicious behavior because encoded commands can obscure the underlying instructions being executed.
 However, encoded PowerShell commands are not inherently malicious and may be used for legitimate administrative purposes.
 The recorded SHA-256 hash matches the hash identified during the previous PowerShell investigation. This demonstrates that the same executable can be associated with different behaviors depending on its command-line arguments.
-Based on the known activity performed during this controlled lab, the process creation is consistent with an intentional, benign simulation.
+Based on the known activity performed during this controlled lab, the process creation is consistent with an intentional, benign simulation.<br>
+Controlled Powershell Command 
 
+![PowerShell Encoded Command Execution](screenshots/powershell-encoded-command-execution.png)
 ---
 
 ## Skills Developed
