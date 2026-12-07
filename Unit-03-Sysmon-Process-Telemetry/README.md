@@ -23,6 +23,26 @@ This screenshot was taken on 9/3/26 and shows the creation of a Notepad process.
 
 ---
 
+## Investigation 2 – Encoded PowerShell Execution
+Investigation Findings
+On October 3, 2026, at 10:37:25 AM, Sysmon recorded an Event ID 1 (Process Creation) on the endpoint SOC-WIN11.
+The process was executed under the user account SOC-WIN11\adpte and assigned Process ID 8136. The Image field identified the executable as:
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+The CommandLine field contained the -NoProfile and -EncodedCommand arguments, indicating that PowerShell was launched without loading its profile scripts and was instructed to execute a Base64-encoded command.
+The ParentImage and ParentCommandLine fields identified another PowerShell process as the parent process, with a Parent Process ID of 1284.
+The following identifiers were recorded:
+SHA-256 Hash:
+7600FFE12DA441FE89D035B13801E8E91D064BC544A27B19A5CF49F6AB8B18F5
+Parent Process GUID:
+{79e52497-3cc2-6ac1-090e-000000000900}
+Security Analysis
+The use of the -EncodedCommand argument represents potentially suspicious behavior because encoded commands can obscure the underlying instructions being executed.
+However, encoded PowerShell commands are not inherently malicious and may be used for legitimate administrative purposes.
+The recorded SHA-256 hash matches the hash identified during the previous PowerShell investigation. This demonstrates that the same executable can be associated with different behaviors depending on its command-line arguments.
+Based on the known activity performed during this controlled lab, the process creation is consistent with an intentional, benign simulation.
+
+---
+
 ## Skills Developed
 
 - Endpoint security monitoring
