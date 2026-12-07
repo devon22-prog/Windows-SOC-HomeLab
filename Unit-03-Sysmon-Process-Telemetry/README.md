@@ -47,6 +47,7 @@ Controlled Powershell Command
 ![PowerShell Encoded Command Execution](screenshots/powershell-encoded-command-execution.png) <br>
 
 Safely Decoding Powershell Command 
+
 ![Decoded PowerShell Command](screenshots/powershell-decoded-command.png)
 ---
 
