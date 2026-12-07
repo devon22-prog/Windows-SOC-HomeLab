@@ -25,6 +25,8 @@ Created a local test account and investigated Event IDs 4720, 4625, and 4624. Co
 ### [Unit 03 - Sysmon and Process Telemetry](./Unit-03-Sysmon-Process-Telemetry/)
 Installed Microsoft Sysmon and investigated Event ID 1. Examined process execution details, command lines, executable paths, hashes, and parent-child process relationships involving PowerShell and Notepad.
 
+### [Unit 04 - Sysmon and Network Telemetry](./Unit-04-Sysmon-Network-Telemetry/)
+Status: In Progress
 ## Skills Practiced
 
 - Windows security event analysis
