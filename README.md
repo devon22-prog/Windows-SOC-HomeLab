@@ -27,6 +27,16 @@ Installed Microsoft Sysmon and investigated Event ID 1. Examined process executi
 
 ### [Unit 04 - Sysmon and Network Telemetry](./Unit-04-Sysmon-Network-Telemetry/)
 Status: In Progress
+
+### [Unit 05 - SIEM and KQL Fundamentals](./Unit-05-SIEM-and-KQL/)
+
+- SIEM architecture and log analysis
+- Kusto Query Language (KQL)
+- Security event filtering and aggregation
+- Security event correlation
+- Detection query development
+
+**Status:** In Progress
 ## Skills Practiced
 
 - Windows security event analysis
